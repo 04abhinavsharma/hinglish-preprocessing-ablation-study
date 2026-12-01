@@ -1,0 +1,20 @@
+index,text,true_label,true_class,prediction,probability_class_0,probability_class_1,confidence,correct,case_type
+476,"क्योंकि हम सब जानते हैं कि हर एक कानून सिर्फ तुम्हारी रक्षा करने के लिए है, और पूरी तरह से तर्कसंगत है...",1,1,1,0.0001238618860952556,0.9998761415481567,0.9998761415481567,True,Correct
+826,हाँ ... वे बहुत प्रशिक्षित थे कि यह भी ऐसा करने के लिए बाध्य था!,1,1,1,0.00012562875053845346,0.9998743534088135,0.9998743534088135,True,Correct
+282,युद्धन स्काइप्पे उस टीम पर असली शक्ति थी ।,1,1,1,0.00012679178325925022,0.999873161315918,0.999873161315918,True,Correct
+878,"खैर, यह देखना अच्छा है कि हम जल्दी से प्रक्षेपन को बंद कर रहे हैं.",1,1,1,0.00012810330372303724,0.9998718500137329,0.9998718500137329,True,Correct
+85,इसे इस के साथ बंद करो... क्या आप मुझे बता रहे हैं कि पिंक समाज के बाक़ी की तरह हैं?,1,1,1,0.0001286600745515898,0.9998713731765747,0.9998713731765747,True,Correct
+166,लोल उस तकनीक को सन्‌ 1984 में भी उपलब्ध किया गया था!,1,1,1,0.00012858292029704899,0.9998713731765747,0.9998713731765747,True,Correct
+364,"रुको, यह कैसे पहले से ही काम करता है कि नहीं है?",1,1,1,0.0001291759981540963,0.999870777130127,0.999870777130127,True,Correct
+475,यहोवा ने आदम और हव्वा को मिस्र से आज़ाद किया,1,1,1,0.00013060716446489096,0.9998693466186523,0.9998693466186523,True,Correct
+623,"यह पिछले एयरबेंडर के साथ एक तीन तरह से टाई है, Yigivien, और एंडर के खेल!",1,1,1,0.00013266265159472823,0.99986732006073,0.99986732006073,True,Correct
+463,यह उन सभी बममैन खेलों से ध्यान भंग कर सकता है... ... वे बाहर डाल रहे हैं.,1,1,1,0.0001345882919849828,0.9998654127120972,0.9998654127120972,True,Correct
+595,"lois lane hai falling, accelerating par an initial rate of 32 feet per second per second. superman swoops down ko save uski by reaching out do arms of steel. miss lane, who hai now traveling par approximately 120 miles an hour, hits unhe aur hai immediately sliced into teen equal pieces.",0,0,1,0.0015524352202191949,0.9984475374221802,0.9984475374221802,False,Incorrect
+483,Kyunki tumhe sab kuch ata hai na,1,1,0,0.9944124817848206,0.005587492138147354,0.9944124817848206,False,Incorrect
+807,"Accha toh aap expert ho, mujhe nahi pata tha",1,1,0,0.9931545257568359,0.006845554336905479,0.9931545257568359,False,Incorrect
+648,ब लेकिन ... . . . . . . . . . . . . . . . . . . . . . . . . . . .,1,1,0,0.9524251222610474,0.047574907541275024,0.9524251222610474,False,Incorrect
+431,Loved your perspective on this topic,0,0,1,0.08679147064685822,0.9132086038589478,0.9132086038589478,False,Incorrect
+162,"not as relieved as i'm ke baare mein ko ho. it's a brave naya world, little lady.",0,0,1,0.19349636137485504,0.8065036535263062,0.8065036535263062,False,Incorrect
+295,we've kind of raha involved mein a five-year experiment.,0,0,1,0.2772495746612549,0.7227503657341003,0.7227503657341003,False,Incorrect
+176,@chatmasala9 hahaha but bieber sy bachna mushkil hi nahi naa mumkin hae ;) #sarcasm,0,0,1,0.34682348370552063,0.6531765460968018,0.6531765460968018,False,Incorrect
+746,@TbgDgc ab aap cool ho toh garmi toh hogi na #Irony,1,1,0,0.609003484249115,0.3909964859485626,0.609003484249115,False,Incorrect

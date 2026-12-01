@@ -1,0 +1,21 @@
+index,text,true_label,true_class,prediction,probability_class_0,probability_class_1,confidence,correct,case_type
+85,इसे इस के साथ बंद करो... क्या आप मुझे बता रहे हैं कि पिंक समाज के बाक़ी की तरह हैं?,1,1,1,0.00014393063611350954,0.9998559951782227,0.9998559951782227,True,Correct
+463,यह उन सभी बममैन खेलों से ध्यान भंग कर सकता है... ... वे बाहर डाल रहे हैं.,1,1,1,0.00014399764768313617,0.9998559951782227,0.9998559951782227,True,Correct
+476,"क्योंकि हम सब जानते हैं कि हर एक कानून सिर्फ तुम्हारी रक्षा करने के लिए है, और पूरी तरह से तर्कसंगत है...",1,1,1,0.00014408059359993786,0.9998558759689331,0.9998558759689331,True,Correct
+328,"लेकिन फॉक्स समाचार और बजाने वाले बच्चे विश्वास करते हैं क्योंकि वे कहते हैं कि Conton बुरा है, और हम सभी जानते हैं कि वह सब बुरा सामान वह किया गया है के कारण बुरा है, और क्योंकि फॉक्स समाचार और नाटक कहते हैं कि वह बुरा है, इसलिए वह बुरा है",1,1,1,0.00014447640569414943,0.9998555183410645,0.9998555183410645,True,Correct
+475,यहोवा ने आदम और हव्वा को मिस्र से आज़ाद किया,1,1,1,0.0001447998220100999,0.9998551607131958,0.9998551607131958,True,Correct
+479,"लानत तूफानीलैंड, मैं जानता था कि तुम प्रकाशों का एक गुच्छा थे.",1,1,1,0.0001450539566576481,0.9998549222946167,0.9998549222946167,True,Correct
+826,हाँ ... वे बहुत प्रशिक्षित थे कि यह भी ऐसा करने के लिए बाध्य था!,1,1,1,0.0001453467848477885,0.9998546838760376,0.9998546838760376,True,Correct
+166,लोल उस तकनीक को सन्‌ 1984 में भी उपलब्ध किया गया था!,1,1,1,0.0001462974469177425,0.9998537302017212,0.9998537302017212,True,Correct
+878,"खैर, यह देखना अच्छा है कि हम जल्दी से प्रक्षेपन को बंद कर रहे हैं.",1,1,1,0.0001468591799493879,0.9998531341552734,0.9998531341552734,True,Correct
+623,"यह पिछले एयरबेंडर के साथ एक तीन तरह से टाई है, Yigivien, और एंडर के खेल!",1,1,1,0.0001473881711717695,0.9998525381088257,0.9998525381088257,True,Correct
+295,we've kind of raha involved mein a five-year experiment.,0,0,1,0.0006664792890660465,0.9993334412574768,0.9993334412574768,False,Incorrect
+595,"lois lane hai falling, accelerating par an initial rate of 32 feet per second per second. superman swoops down ko save uski by reaching out do arms of steel. miss lane, who hai now traveling par approximately 120 miles an hour, hits unhe aur hai immediately sliced into teen equal pieces.",0,0,1,0.002103897277265787,0.9978960752487183,0.9978960752487183,False,Incorrect
+607,"Wow yaar, teri story dekh kar mera din ban gaya",1,1,0,0.9973956346511841,0.002604324370622635,0.9973956346511841,False,Incorrect
+504,@BeYess Virodhabhasam? (#Irony),0,0,1,0.008012896403670311,0.9919871091842651,0.9919871091842651,False,Incorrect
+807,"Accha toh aap expert ho, mujhe nahi pata tha",1,1,0,0.9766476154327393,0.023352378979325294,0.9766476154327393,False,Incorrect
+163,It's Ravi bopara and samit Patel against India! #irony yeh Kay ho Radha hai bhaiya?,0,0,1,0.03583422675728798,0.9641658067703247,0.9641658067703247,False,Incorrect
+816,"so, yeh spring, main get ko go ko tha international space station. oh, mera word, a trip ko tha heavens.",0,0,1,0.0489814355969429,0.9510186314582825,0.9510186314582825,False,Incorrect
+483,Kyunki tumhe sab kuch ata hai na,1,1,0,0.939864456653595,0.06013551726937294,0.939864456653595,False,Incorrect
+648,ब लेकिन ... . . . . . . . . . . . . . . . . . . . . . . . . . . .,1,1,0,0.9298002123832703,0.07019983232021332,0.9298002123832703,False,Incorrect
+176,@chatmasala9 hahaha but bieber sy bachna mushkil hi nahi naa mumkin hae ;) #sarcasm,0,0,1,0.188063383102417,0.8119365572929382,0.8119365572929382,False,Incorrect

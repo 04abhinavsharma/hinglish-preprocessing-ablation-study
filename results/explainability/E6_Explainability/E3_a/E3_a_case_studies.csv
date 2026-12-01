@@ -1,0 +1,18 @@
+index,text,true_label,true_class,prediction,probability_class_0,probability_class_1,confidence,correct,case_type
+100,Apni biwi ko haq Dena nahi hai par dusre ki biwi k haq k liye ladna hai. #TripleTalaq #HypocriteGaurakshaks,0,0,0,0.9998574256896973,0.00014254760753829032,0.9998574256896973,True,Correct
+328,"लेकिन फॉक्स समाचार और बजाने वाले बच्चे विश्वास करते हैं क्योंकि वे कहते हैं कि Conton बुरा है, और हम सभी जानते हैं कि वह सब बुरा सामान वह किया गया है के कारण बुरा है, और क्योंकि फॉक्स समाचार और नाटक कहते हैं कि वह बुरा है, इसलिए वह बुरा है",1,1,1,0.00014267503865994513,0.9998573064804077,0.9998573064804077,True,Correct
+716,Haha iske bolne se Kya hota h. Triple talaq hataya na,0,0,0,0.9998550415039062,0.00014496533549390733,0.9998550415039062,True,Correct
+85,इसे इस के साथ बंद करो... क्या आप मुझे बता रहे हैं कि पिंक समाज के बाक़ी की तरह हैं?,1,1,1,0.0001458062615711242,0.9998542070388794,0.9998542070388794,True,Correct
+463,यह उन सभी बममैन खेलों से ध्यान भंग कर सकता है... ... वे बाहर डाल रहे हैं.,1,1,1,0.00014574482338503003,0.9998542070388794,0.9998542070388794,True,Correct
+479,"लानत तूफानीलैंड, मैं जानता था कि तुम प्रकाशों का एक गुच्छा थे.",1,1,1,0.00014619047578889877,0.9998537302017212,0.9998537302017212,True,Correct
+596,"Dono teams mai se jo bhi jeetay,asal jeet cricket aur mere Pakistan ki ho gi #CricketKiHalalala #CricketComesHome #WorldXI",0,0,0,0.9998536109924316,0.00014635840489063412,0.9998536109924316,True,Correct
+475,यहोवा ने आदम और हव्वा को मिस्र से आज़ाद किया,1,1,1,0.0001465093664592132,0.9998534917831421,0.9998534917831421,True,Correct
+212,"Sir India me sabse gandi,ghatiya kuch hai to politics aur sari party ek hi thali ke chatte hai.",0,0,0,0.9998534917831421,0.00014649707009084523,0.9998534917831421,True,Correct
+34,"रुको, क्या, क्या तुम मुझे graryiripy कह रहे हैं... ... टाइटैन में आविष्कार नहीं किया गया था?",1,1,1,0.00014703429769724607,0.9998528957366943,0.9998528957366943,True,Correct
+595,"lois lane hai falling, accelerating par an initial rate of 32 feet per second per second. superman swoops down ko save uski by reaching out do arms of steel. miss lane, who hai now traveling par approximately 120 miles an hour, hits unhe aur hai immediately sliced into teen equal pieces.",0,0,1,0.002532823709771037,0.9974671602249146,0.9974671602249146,False,Incorrect
+295,we've kind of raha involved mein a five-year experiment.,0,0,1,0.014411003328859806,0.9855889678001404,0.9855889678001404,False,Incorrect
+483,Kyunki tumhe sab kuch ata hai na,1,1,0,0.982617199420929,0.01738283969461918,0.982617199420929,False,Incorrect
+807,"Accha toh aap expert ho, mujhe nahi pata tha",1,1,0,0.9228192567825317,0.07718074321746826,0.9228192567825317,False,Incorrect
+816,"so, yeh spring, main get ko go ko tha international space station. oh, mera word, a trip ko tha heavens.",0,0,1,0.07896440476179123,0.9210355877876282,0.9210355877876282,False,Incorrect
+163,It's Ravi bopara and samit Patel against India! #irony yeh Kay ho Radha hai bhaiya?,0,0,1,0.1008901298046112,0.8991098999977112,0.8991098999977112,False,Incorrect
+162,"not as relieved as i'm ke baare mein ko ho. it's a brave naya world, little lady.",0,0,1,0.41550469398498535,0.5844953060150146,0.5844953060150146,False,Incorrect

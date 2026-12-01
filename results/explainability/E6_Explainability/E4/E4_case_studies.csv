@@ -1,0 +1,19 @@
+index,text,true_label,true_class,prediction,probability_class_0,probability_class_1,confidence,correct,case_type
+480,Abe chutiye.tere nazayes baap log alaah hu akbar krke blast n duniya bhar aatank macha rkhe h wo dikhta h kbhi? Triple talaq pe bol ? Pig,0,0,0,0.999849796295166,0.00015016265388112515,0.999849796295166,True,Correct
+212,"Sir India me sabse gandi,ghatiya kuch hai to politics aur sari party ek hi thali ke chatte hai.",0,0,0,0.9998369216918945,0.00016305994358845055,0.9998369216918945,True,Correct
+13,Jab shiv sena wale mumbai main north indian ko pitte hai.wo bhi kya desh bhagti hai in ki ?. Sab vote bank ki politics hai,0,0,0,0.9998360872268677,0.00016388671065215021,0.9998360872268677,True,Correct
+79,lol chutiye kam se kam dusri shaadi toh nahi ki na tum mulle triple talaq bolkar dusri teesri shaadi karlete ho,0,0,0,0.9998351335525513,0.0001648983743507415,0.9998351335525513,True,Correct
+749,"Tum jaise madarchod kutto ko 2 kodi ki akal hai ni, 2 kodi ka kuch pata nahi bas bhaukna hai. Harami kutte bacho ki maut pe b politics kr re",0,0,0,0.9998315572738647,0.00016846793005242944,0.9998315572738647,True,Correct
+559,sahi se jaake padho. Instant Triple talaq ban hua hai naki Triple Talaq. Hamesha gadhe hi rahoge.,0,0,0,0.9998304843902588,0.00016944757953751832,0.9998304843902588,True,Correct
+855,SHUKRIYA PAKISTANI QANOON NAFEZ KARNEY WALY EDARO K JIN KI QURBANEYO KI WAJHA SAY AAJ INT CRICKET BAHAL HOWE,0,0,0,0.9998288154602051,0.0001711374061414972,0.9998288154602051,True,Correct
+240,#TripleTalaq Kya congress ka Kapil sibbal supreme court mein Ram mandir ke liye bhe astha wali daleel ke saath Ram mandir ka paksh rakhega?,0,0,0,0.9998257756233215,0.00017424020916223526,0.9998257756233215,True,Correct
+24,Ye triple talaq dekhne ke baad mujhe ye samaj nahi aaraha hai ki bc ye baaris ka mausam hai ya Talaq ka pic.twitter.com/zO7uxd77YD,0,0,0,0.9998254179954529,0.00017458478396292776,0.9998254179954529,True,Correct
+562,"Rahul ji aap kyun is politics me aaye ho, aap ka kaam hai foreign-woregin ghumte raho , moj_maja karo . Life enjoy karo",0,0,0,0.9998193383216858,0.00018066891061607748,0.9998193383216858,True,Correct
+431,Loved your perspective on this topic,0,0,1,0.0010420350590720773,0.9989579916000366,0.9989579916000366,False,Incorrect
+295,we've kind of raha involved mein a five-year experiment.,0,0,1,0.0023086918517947197,0.99769127368927,0.99769127368927,False,Incorrect
+607,"Wow yaar, teri story dekh kar mera din ban gaya",1,1,0,0.975521981716156,0.024477990344166756,0.975521981716156,False,Incorrect
+648,ब लेकिन ... . . . . . . . . . . . . . . . . . . . . . . . . . . .,1,1,0,0.9600979089736938,0.03990202024579048,0.9600979089736938,False,Incorrect
+163,It's Ravi bopara and samit Patel against India! #irony yeh Kay ho Radha hai bhaiya?,0,0,1,0.15342961251735687,0.8465703725814819,0.8465703725814819,False,Incorrect
+595,"lois lane hai falling, accelerating par an initial rate of 32 feet per second per second. superman swoops down ko save uski by reaching out do arms of steel. miss lane, who hai now traveling par approximately 120 miles an hour, hits unhe aur hai immediately sliced into teen equal pieces.",0,0,1,0.17023128271102905,0.829768717288971,0.829768717288971,False,Incorrect
+4,yeah either woh ya gloria estefan tha right eventually tha rhythm hai going ko get tum,1,1,0,0.7554274797439575,0.24457259476184845,0.7554274797439575,False,Incorrect
+807,"Accha toh aap expert ho, mujhe nahi pata tha",1,1,0,0.6842179298400879,0.3157820701599121,0.6842179298400879,False,Incorrect

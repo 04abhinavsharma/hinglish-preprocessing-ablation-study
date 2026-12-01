@@ -1,0 +1,82 @@
+[
+    {
+        "Experiment": "E0",
+        "accuracy": 0.9386845039018952,
+        "macro_precision": 0.9415784383589536,
+        "macro_recall": 0.9353733815115928,
+        "macro_f1": 0.9377134452349238,
+        "weighted_f1": 0.9384677497351605,
+        "roc_auc": 0.9903066345478267,
+        "average_precision": 0.992120040394412
+    },
+    {
+        "Experiment": "E1",
+        "accuracy": 0.9375696767001116,
+        "macro_precision": 0.9385607998139966,
+        "macro_recall": 0.935448660042156,
+        "macro_f1": 0.9367680083785662,
+        "weighted_f1": 0.9374585543585112,
+        "roc_auc": 0.9908762420957544,
+        "average_precision": 0.9926407204805596
+    },
+    {
+        "Experiment": "E2",
+        "accuracy": 0.9420289855072465,
+        "macro_precision": 0.9433991862842336,
+        "macro_recall": 0.9397320084311954,
+        "macro_f1": 0.9412544080604534,
+        "weighted_f1": 0.9419086627970648,
+        "roc_auc": 0.9897545919903644,
+        "average_precision": 0.991522079873359
+    },
+    {
+        "Experiment": "E3a",
+        "accuracy": 0.94314381270903,
+        "macro_precision": 0.94469396228708,
+        "macro_recall": 0.9407482685937972,
+        "macro_f1": 0.9423691063035324,
+        "weighted_f1": 0.9430171780081316,
+        "roc_auc": 0.9905952022483188,
+        "average_precision": 0.9923002194700962
+    },
+    {
+        "Experiment": "E3b",
+        "accuracy": 0.93757,
+        "macro_precision": 0.940243,
+        "macro_recall": 0.934357,
+        "macro_f1": 0.936599,
+        "weighted_f1": 0.93736,
+        "roc_auc": 0.989044,
+        "average_precision": 0.991084
+    },
+    {
+        "Experiment": "E4a",
+        "accuracy": 0.938685,
+        "macro_precision": 0.941578,
+        "macro_recall": 0.935373,
+        "macro_f1": 0.937713,
+        "weighted_f1": 0.938468,
+        "roc_auc": 0.989988,
+        "average_precision": 0.991868
+    },
+    {
+        "Experiment": "E4b",
+        "accuracy": 0.938685,
+        "macro_precision": 0.94048,
+        "macro_recall": 0.936028,
+        "macro_f1": 0.937816,
+        "weighted_f1": 0.938529,
+        "roc_auc": 0.99044,
+        "average_precision": 0.992247
+    },
+    {
+        "Experiment": "E5",
+        "accuracy": 0.921962,
+        "macro_precision": 0.923587,
+        "macro_recall": 0.919038,
+        "macro_f1": 0.920836,
+        "weighted_f1": 0.921752,
+        "roc_auc": 0.98647,
+        "average_precision": 0.989215
+    }
+]

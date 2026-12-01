@@ -1,0 +1,101 @@
+index,text,true_label,true_class,prediction,probability_class_0,probability_class_1,confidence,correct
+0,dusri Bar marriage karogi kya ? Mene Triple talaq to diya nahi,0,0,0,0.999434769153595,0.000565181951969862,0.999434769153595,True
+4,yeah either woh ya gloria estefan tha right eventually tha rhythm hai going ko get tum,1,1,1,0.12762562930583954,0.8723743557929993,0.8723743557929993,True
+13,Jab shiv sena wale mumbai main north indian ko pitte hai.wo bhi kya desh bhagti hai in ki ?. Sab vote bank ki politics hai,0,0,0,0.999612033367157,0.0003879902942571789,0.999612033367157,True
+24,Ye triple talaq dekhne ke baad mujhe ye samaj nahi aaraha hai ki bc ye baaris ka mausam hai ya Talaq ka pic.twitter.com/zO7uxd77YD,0,0,0,0.9996097683906555,0.000390315632103011,0.9996097683906555,True
+34,"रुको, क्या, क्या तुम मुझे graryiripy कह रहे हैं... ... टाइटैन में आविष्कार नहीं किया गया था?",1,1,1,0.00014162065053824335,0.9998583793640137,0.9998583793640137,True
+41,"भगवान 'माका, पागलों के स्वतंत्र घर के देश आशीर्वाद देते हैं.",1,1,1,0.0001424707006663084,0.9998575448989868,0.9998575448989868,True
+49,जेनियानियाcolombia. kgm,1,1,1,0.00018673624435905367,0.9998132586479187,0.9998132586479187,True
+63,"Politics ke liye kuch log kuch bhi karne ke liye taiyar rahte hai. Lasho pe bhi siasat. But then again, AAP is wannabe congress with no base",0,0,0,0.9992259740829468,0.0007740104920230806,0.9992259740829468,True
+64,"but but..she did them herself, so that's pasand, original and so edgy!",1,1,1,0.00015633822476956993,0.9998435974121094,0.9998435974121094,True
+79,lol chutiye kam se kam dusri shaadi toh nahi ki na tum mulle triple talaq bolkar dusri teesri shaadi karlete ho,0,0,0,0.9996137022972107,0.0003863762249238789,0.9996137022972107,True
+85,इसे इस के साथ बंद करो... क्या आप मुझे बता रहे हैं कि पिंक समाज के बाक़ी की तरह हैं?,1,1,1,0.0001286600745515898,0.9998713731765747,0.9998713731765747,True
+100,Apni biwi ko haq Dena nahi hai par dusre ki biwi k haq k liye ladna hai. #TripleTalaq #HypocriteGaurakshaks,0,0,0,0.9987820982933044,0.0012179544428363442,0.9987820982933044,True
+101,Hindi filmo ki piracy ka standard din-b-din girta ja raha hai :-( #Bollywood #hindimovies,0,0,0,0.9952421188354492,0.004757872316986322,0.9952421188354492,True
+129,"i, for one, support mccarthy and his methods.",1,1,1,0.00017810329154599458,0.9998219609260559,0.9998219609260559,True
+133,obviously because it isn't rated m it's a kids game,1,1,1,0.0001932080340338871,0.999806821346283,0.999806821346283,True
+140,Online resources se bahut kuch seekh rahe,0,0,0,0.9964913725852966,0.0035085626877844334,0.9964913725852966,True
+142,वह कितना आकर्षक लगता है!,1,1,1,0.00019097754557151347,0.9998090863227844,0.9998090863227844,True
+145,it can be pretty quiet around there too,1,1,1,0.025791151449084282,0.9742087721824646,0.9742087721824646,True
+162,"not as relieved as i'm ke baare mein ko ho. it's a brave naya world, little lady.",0,0,1,0.19349636137485504,0.8065036535263062,0.8065036535263062,False
+163,It's Ravi bopara and samit Patel against India! #irony yeh Kay ho Radha hai bhaiya?,0,0,0,0.9940170049667358,0.0059829894453287125,0.9940170049667358,True
+166,लोल उस तकनीक को सन्‌ 1984 में भी उपलब्ध किया गया था!,1,1,1,0.00012858292029704899,0.9998713731765747,0.9998713731765747,True
+173,"Aajkal triple talaq ke kisse nazar nahi aa rhe,arey haa ab koi chunaav thodi @INCIndia @RanaAyyub",0,0,0,0.9996169805526733,0.00038305018097162247,0.9996169805526733,True
+176,@chatmasala9 hahaha but bieber sy bachna mushkil hi nahi naa mumkin hae ;) #sarcasm,0,0,1,0.34682348370552063,0.6531765460968018,0.6531765460968018,False
+196,"well, main like woh. here tum go.",0,0,0,0.882998526096344,0.11700141429901123,0.882998526096344,True
+210,लेकिन कैसा?,1,1,1,0.0009356046211905777,0.9990643858909607,0.9990643858909607,True
+212,"Sir India me sabse gandi,ghatiya kuch hai to politics aur sari party ek hi thali ke chatte hai.",0,0,0,0.9996121525764465,0.00038785586366429925,0.9996121525764465,True
+221,you are sach mein helpful aren't ya?,1,1,1,0.00022143221576698124,0.9997785687446594,0.9997785687446594,True
+240,#TripleTalaq Kya congress ka Kapil sibbal supreme court mein Ram mandir ke liye bhe astha wali daleel ke saath Ram mandir ka paksh rakhega?,0,0,0,0.9994049072265625,0.0005950607010163367,0.9994049072265625,True
+261,Its all about politics Agar kisi ko triple talaaq ke bare me nahi pata hai to uske bare me puche Aur media ko dalali band kar dena chahiye,0,0,0,0.9993804693222046,0.0006195197347551584,0.9993804693222046,True
+281,"isiliye tumhari aukaat 2 kodi ki hai , laash jaise words use karke apni politics nhi chamka paoge BABU",0,0,0,0.9996127486228943,0.0003873219829984009,0.9996127486228943,True
+282,युद्धन स्काइप्पे उस टीम पर असली शक्ति थी ।,1,1,1,0.00012679178325925022,0.999873161315918,0.999873161315918,True
+290,Salu bhai @osamafit #fitness #desi #bodybuilding #punjabi #toronto #brampton #dubai #vancouver #mumbai #delhi #youtube #bollywood #workoutpic.twitter.com/66Nzbavwwj,0,0,0,0.9996001124382019,0.00039995534461922944,0.9996001124382019,True
+295,we've kind of raha involved mein a five-year experiment.,0,0,1,0.2772495746612549,0.7227503657341003,0.7227503657341003,False
+323,"जी हाँ, विद्रोही बेड़े सुरक्षा सेना",1,1,1,0.0001429085386916995,0.9998570680618286,0.9998570680618286,True
+328,"लेकिन फॉक्स समाचार और बजाने वाले बच्चे विश्वास करते हैं क्योंकि वे कहते हैं कि Conton बुरा है, और हम सभी जानते हैं कि वह सब बुरा सामान वह किया गया है के कारण बुरा है, और क्योंकि फॉक्स समाचार और नाटक कहते हैं कि वह बुरा है, इसलिए वह बुरा है",1,1,1,0.000141989512485452,0.999858021736145,0.999858021736145,True
+333,let's not talk ke baare mein yeh mein front of hamara friends.,0,0,0,0.8826748132705688,0.11732511967420578,0.8826748132705688,True
+346,"yeah, 'cause intelligent systems was planning on making majora's mask otherwise.",1,1,1,0.00016851643158588558,0.9998314380645752,0.9998314380645752,True
+364,"रुको, यह कैसे पहले से ही काम करता है कि नहीं है?",1,1,1,0.0001291759981540963,0.999870777130127,0.999870777130127,True
+376,क्या एक कोल,1,1,1,0.0002064035797957331,0.9997935891151428,0.9997935891151428,True
+378,"smart cookie, isn't he?",1,1,1,0.00025165468105114996,0.9997482895851135,0.9997482895851135,True
+380,"""requirements are easy"" - a few 6 stars - keep c3/g1",1,1,1,0.0001985113776754588,0.9998014569282532,0.9998014569282532,True
+387,"but straight white males are the untermensch, don't you know?",1,1,1,0.0001366802171105519,0.9998632669448853,0.9998632669448853,True
+389,"@ZeeNews Nyra Hasan,Triple Talaq ki Ladai ke liye Muslim Mahilaon ko Himmat se ladna hoga,MULLAS MOULAVIS Gidhdh jaise Nochna chahte hein.",0,0,0,0.9995695948600769,0.0004303559835534543,0.9995695948600769,True
+394,itz nawt the religin it's just ignorince.,1,1,1,0.0001583745761308819,0.999841570854187,0.999841570854187,True
+397,Unko to politics hi khelna hai. Aap hi galat samajh liye.,0,0,0,0.9995905756950378,0.00040944648208096623,0.9995905756950378,True
+408,"um, it's komen for the cure, not komen for the poor.",1,1,1,0.00016828424122650176,0.9998316764831543,0.9998316764831543,True
+415,no porque es misoginia,1,1,1,0.00017299101455137134,0.9998270869255066,0.9998270869255066,True
+424,"Another cheat day post, relatable content",1,1,1,0.00019038048048969358,0.9998096823692322,0.9998096823692322,True
+431,Loved your perspective on this topic,0,0,1,0.08679147064685822,0.9132086038589478,0.9132086038589478,False
+444,administrative reforms? Woh toh bass election time mein yaad aata hai,1,1,1,0.00016350881196558475,0.9998364448547363,0.9998364448547363,True
+453,और Ranin कहाँ हैं?,1,1,1,0.0001667533942963928,0.9998332262039185,0.9998332262039185,True
+463,यह उन सभी बममैन खेलों से ध्यान भंग कर सकता है... ... वे बाहर डाल रहे हैं.,1,1,1,0.0001345882919849828,0.9998654127120972,0.9998654127120972,True
+465,Aaj ki Politics ko dekhkar ek purani kahavat sahi lagti hai. 'JIDHAR DEKHE HANDA PARAAT SOHAR GAAVE SAARI RAAT' mai iski ninda karta hu.,0,0,0,0.9995929598808289,0.00040708755841478705,0.9995929598808289,True
+475,यहोवा ने आदम और हव्वा को मिस्र से आज़ाद किया,1,1,1,0.00013060716446489096,0.9998693466186523,0.9998693466186523,True
+476,"क्योंकि हम सब जानते हैं कि हर एक कानून सिर्फ तुम्हारी रक्षा करने के लिए है, और पूरी तरह से तर्कसंगत है...",1,1,1,0.0001238618860952556,0.9998761415481567,0.9998761415481567,True
+479,"लानत तूफानीलैंड, मैं जानता था कि तुम प्रकाशों का एक गुच्छा थे.",1,1,1,0.00013613561168313026,0.999863862991333,0.999863862991333,True
+480,Abe chutiye.tere nazayes baap log alaah hu akbar krke blast n duniya bhar aatank macha rkhe h wo dikhta h kbhi? Triple talaq pe bol ? Pig,0,0,0,0.9996095299720764,0.0003905089688487351,0.9996095299720764,True
+483,Kyunki tumhe sab kuch ata hai na,1,1,0,0.9944124817848206,0.005587492138147354,0.9944124817848206,False
+491,"brb, installing giant aura",1,1,1,0.00019279470143374056,0.9998071789741516,0.9998071789741516,True
+504,@BeYess Virodhabhasam? (#Irony),0,0,0,0.5231501460075378,0.47684988379478455,0.5231501460075378,True
+516,great argument!,1,1,1,0.05670124664902687,0.9432987570762634,0.9432987570762634,True
+537,you're missing out that women always have been the main victims of war!,1,1,1,0.00025627383729442954,0.9997437596321106,0.9997437596321106,True
+548,"he's a top tier fox, not a koopaling...",1,1,1,0.00013649032916873693,0.9998635053634644,0.9998635053634644,True
+556,I am as much against triple talaq as child marriage.aur Haan sati bhi Kuch 200 saal pehle hi khatam hua Hai apni sabhyata mein,0,0,0,0.9987505674362183,0.0012493986869230866,0.9987505674362183,True
+559,sahi se jaake padho. Instant Triple talaq ban hua hai naki Triple Talaq. Hamesha gadhe hi rahoge.,0,0,0,0.9996134638786316,0.00038650844362564385,0.9996134638786316,True
+562,"Rahul ji aap kyun is politics me aaye ho, aap ka kaam hai foreign-woregin ghumte raho , moj_maja karo . Life enjoy karo",0,0,0,0.9995154142379761,0.00048458503442816436,0.9995154142379761,True
+595,"lois lane hai falling, accelerating par an initial rate of 32 feet per second per second. superman swoops down ko save uski by reaching out do arms of steel. miss lane, who hai now traveling par approximately 120 miles an hour, hits unhe aur hai immediately sliced into teen equal pieces.",0,0,1,0.0015524352202191949,0.9984475374221802,0.9984475374221802,False
+596,"Dono teams mai se jo bhi jeetay,asal jeet cricket aur mere Pakistan ki ho gi #CricketKiHalalala #CricketComesHome #WorldXI",0,0,0,0.9996069073677063,0.00039315957110375166,0.9996069073677063,True
+601,*woosh* didn't sochta i needed the,1,1,1,0.00014154826931189746,0.9998583793640137,0.9998583793640137,True
+607,"Wow yaar, teri story dekh kar mera din ban gaya",1,1,1,0.42757874727249146,0.5724211931228638,0.5724211931228638,True
+623,"यह पिछले एयरबेंडर के साथ एक तीन तरह से टाई है, Yigivien, और एंडर के खेल!",1,1,1,0.00013266265159472823,0.99986732006073,0.99986732006073,True
+634,it's theek because they're not american,1,1,1,0.00016107759438455105,0.9998389482498169,0.9998389482498169,True
+641,Sir aap bole diya hai.kaise dekh sakte hai moive hum.bas aap he bache hai Bollywood main living legend Amit bachan ke baad,0,0,0,0.9990420937538147,0.0009578855824656785,0.9990420937538147,True
+648,ब लेकिन ... . . . . . . . . . . . . . . . . . . . . . . . . . . .,1,1,0,0.9524251222610474,0.047574907541275024,0.9524251222610474,False
+657,breaking: weld's running mate urges followers to vote for donald trump.,1,1,1,0.00015805794100742787,0.9998419284820557,0.9998419284820557,True
+663,आदम या हव्वा कौन थे?,1,1,1,0.00013624169514514506,0.9998637437820435,0.9998637437820435,True
+687,Triple talaq ? Ye kya hota hai,0,0,0,0.9985452890396118,0.0014547776663675904,0.9985452890396118,True
+707,"#Lahore: #World Eleven Ki Aamad #PAK Mai Aalmi Cricket K Liye Aham Qadam Hy, Yeh #Cricket Se Kahien Barh Kar Hy: Chairman #PCB Najam Sethi",0,0,0,0.9995313882827759,0.000468665937660262,0.9995313882827759,True
+716,Haha iske bolne se Kya hota h. Triple talaq hataya na,0,0,0,0.9994750618934631,0.0005250166286714375,0.9994750618934631,True
+721,But bro Dubai me zyaadatar log almost 90% ta indian hi hote hai jo bollywood films dekhte hai. jo wahan pe settled hai,0,0,0,0.9989117383956909,0.0010882558999583125,0.9989117383956909,True
+729,Are isko kam hi kya h.Ab to triple talaq bhi khatm jar diya modi ji ne .,0,0,0,0.9996159076690674,0.0003840128192678094,0.9996159076690674,True
+746,@TbgDgc ab aap cool ho toh garmi toh hogi na #Irony,1,1,0,0.609003484249115,0.3909964859485626,0.609003484249115,False
+749,"Tum jaise madarchod kutto ko 2 kodi ki akal hai ni, 2 kodi ka kuch pata nahi bas bhaukna hai. Harami kutte bacho ki maut pe b politics kr re",0,0,0,0.9995918869972229,0.0004081155057065189,0.9995918869972229,True
+779,"@RajatSharmaLive jab tak triple talaq ko rajnaitik mudda bnaya jayega,tab tak yogi to kya duniya ki koi taakat kch nhi kr sakti",0,0,0,0.9996154308319092,0.0003845795872621238,0.9996154308319092,True
+780,*''Har Baar Tere PyAar mAiN Haar Jata Hoon.! Jaan *''SamjH Nh Aata AashiQ Hoo Yaa Pakistani Cricket TEam.!,0,0,0,0.9996185302734375,0.0003814366355072707,0.9996185302734375,True
+791,"क्षमा करें, मैं भूल गया",1,1,1,0.00014948904572520405,0.9998505115509033,0.9998505115509033,True
+807,"Accha toh aap expert ho, mujhe nahi pata tha",1,1,0,0.9931545257568359,0.006845554336905479,0.9931545257568359,False
+816,"so, yeh spring, main get ko go ko tha international space station. oh, mera word, a trip ko tha heavens.",0,0,0,0.9043319225311279,0.09566811472177505,0.9043319225311279,True
+817,Ye kyaa baat hui #TripleTalaq nahi to ye hi tarika ajma liya pic.twitter.com/mUoyzsTXvh,0,0,0,0.9988253712654114,0.0011746757663786411,0.9988253712654114,True
+823,i do 80 a week so screw you fanboy.,1,1,1,0.00018691367586143315,0.9998131394386292,0.9998131394386292,True
+826,हाँ ... वे बहुत प्रशिक्षित थे कि यह भी ऐसा करने के लिए बाध्य था!,1,1,1,0.00012562875053845346,0.9998743534088135,0.9998743534088135,True
+855,SHUKRIYA PAKISTANI QANOON NAFEZ KARNEY WALY EDARO K JIN KI QURBANEYO KI WAJHA SAY AAJ INT CRICKET BAHAL HOWE,0,0,0,0.9996095299720764,0.000390516419429332,0.9996095299720764,True
+860,"नुकाना गोआ दिआ दि दि दि दि दि दि दि दि दि दि ईमनीनी, फॉन ड ड ड डोना!",1,1,1,0.00013682951976079494,0.9998631477355957,0.9998631477355957,True
+861,Postar Boys three week ka ran karegi aur hit hogi itni low start ke baad bhi ye film bahut aachha pickup karegi #Bollywood #BoxOffice #newspic.twitter.com/CUGo52tlA9,0,0,0,0.9996121525764465,0.00038785047945566475,0.9996121525764465,True
+873,वर्मर्टमबर्ग बेल.,1,1,1,0.00015241171058733016,0.9998475313186646,0.9998475313186646,True
+878,"खैर, यह देखना अच्छा है कि हम जल्दी से प्रक्षेपन को बंद कर रहे हैं.",1,1,1,0.00012810330372303724,0.9998718500137329,0.9998718500137329,True
+881,"yeah, but hillary was just as bura.",1,1,1,0.0002871796896215528,0.9997127652168274,0.9997127652168274,True
+884,"are you trying to kaho companies hype a release window (re:date) kab they have nahi intention of honouring , please kaho it isn't so.",1,1,1,0.00037703823181800544,0.9996229410171509,0.9996229410171509,True
+889,"Whatsapp pe #TripleTalaq ho saqta hai to Kuch v ho sakta hai! Kya ek larki ka ""jindegi"" se ""suspension"" bara ho gaya",0,0,0,0.9983439445495605,0.0016561088850721717,0.9983439445495605,True
+895,and those mexicans are taking the jobs of american rapists!,1,1,1,0.00016415852587670088,0.9998358488082886,0.9998358488082886,True

@@ -1,0 +1,2 @@
+experiment,n_aligned_examples,mean_spearman_ig_occlusion,mean_top_k_overlap
+E5,30,0.0011059448425495906,0.3133333333333333

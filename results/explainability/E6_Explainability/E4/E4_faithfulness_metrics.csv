@@ -1,0 +1,2 @@
+experiment,n_examples,mean_comprehensiveness,mean_sufficiency_difference,mean_deletion_aopc,mean_insertion_aopc
+E4,30,0.11248268963148196,0.15528080600003402,0.2149174092857847,0.2814696935515742

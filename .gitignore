@@ -20,7 +20,7 @@ models/
 *.pt
 *.pth
 
-# Keep selected result summaries/plots only if intentionally copied into results/
-results/*
-!results/README.md
-!results/.gitkeep
+# Ignore temporary files, but include experiment results
+results/
+!results/
+!results/**

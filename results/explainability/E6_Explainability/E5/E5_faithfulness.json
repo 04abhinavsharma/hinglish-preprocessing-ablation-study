@@ -1,0 +1,1058 @@
+[
+  {
+    "index": 0,
+    "text": "dusri Bar marriage karogi kya ? Mene Triple talaq to diya nahi",
+    "true_label": "0",
+    "prediction": 0,
+    "original_confidence": 0.999434769153595,
+    "comprehensiveness": 0.8321990072727203,
+    "sufficiency_difference": 0.9951331918127835,
+    "deletion_aopc": 0.9539828831426954,
+    "insertion_aopc": 0.6112135003786534,
+    "important_tokens": [
+      "▁ta",
+      "laq",
+      "▁nahi"
+    ],
+    "deletion_curve": [
+      0.999434769153595,
+      0.16723576188087463,
+      0.10201971977949142,
+      0.0015746827702969313,
+      0.0002753764856606722,
+      0.00045880855759605765,
+      0.001146966591477394
+    ],
+    "insertion_curve": [
+      0.001146966591477394,
+      0.004301577340811491,
+      0.00239738542586565,
+      0.6719732880592346,
+      0.9972090125083923,
+      0.9988467693328857,
+      0.999434769153595
+    ]
+  },
+  {
+    "index": 4,
+    "text": "yeah either woh ya gloria estefan tha right eventually tha rhythm hai going ko get tum",
+    "true_label": "1",
+    "prediction": 1,
+    "original_confidence": 0.8723743557929993,
+    "comprehensiveness": -0.05837172269821167,
+    "sufficiency_difference": -0.1240386962890625,
+    "deletion_aopc": -0.08457149068514506,
+    "insertion_aopc": -0.2092736760775248,
+    "important_tokens": [
+      "▁",
+      "▁ko",
+      "▁hai"
+    ],
+    "deletion_curve": [
+      0.8723743557929993,
+      0.9307460784912109,
+      0.9400719404220581,
+      0.9499077796936035,
+      0.9578682780265808,
+      0.9640429019927979,
+      0.9990381002426147
+    ],
+    "insertion_curve": [
+      0.9990381002426147,
+      0.9964130520820618,
+      0.7931799292564392,
+      0.27047115564346313,
+      0.828404426574707,
+      0.9777436256408691,
+      0.8723743557929993
+    ]
+  },
+  {
+    "index": 13,
+    "text": "Jab shiv sena wale mumbai main north indian ko pitte hai.wo bhi kya desh bhagti hai in ki ?. Sab vote bank ki politics hai",
+    "true_label": "0",
+    "prediction": 0,
+    "original_confidence": 0.999612033367157,
+    "comprehensiveness": 0.0004544854164123535,
+    "sufficiency_difference": 0.9985697015654296,
+    "deletion_aopc": 0.7165673572841721,
+    "insertion_aopc": 0.8322117070007758,
+    "important_tokens": [
+      "▁hai",
+      "▁hai",
+      ".",
+      "▁hai",
+      "sh",
+      "s",
+      "▁bhi"
+    ],
+    "deletion_curve": [
+      0.999612033367157,
+      0.9991575479507446,
+      0.6487754583358765,
+      0.044415805488824844,
+      0.004286510404199362,
+      0.0007975537446327507,
+      0.000835180573631078
+    ],
+    "insertion_curve": [
+      0.000835180573631078,
+      0.0010423318017274141,
+      0.9989718198776245,
+      0.9994574189186096,
+      0.9995926022529602,
+      0.999605119228363,
+      0.999612033367157
+    ]
+  },
+  {
+    "index": 24,
+    "text": "Ye triple talaq dekhne ke baad mujhe ye samaj nahi aaraha hai ki bc ye baaris ka mausam hai ya Talaq ka pic.twitter.com/zO7uxd77YD",
+    "true_label": "0",
+    "prediction": 0,
+    "original_confidence": 0.9996097683906555,
+    "comprehensiveness": 0.0049059391021728516,
+    "sufficiency_difference": 0.9767520166933537,
+    "deletion_aopc": 0.6597582111135125,
+    "insertion_aopc": 0.7574442931606123,
+    "important_tokens": [
+      "ne",
+      "d",
+      "7",
+      "com",
+      "laq",
+      "▁hai",
+      "q",
+      "z"
+    ],
+    "deletion_curve": [
+      0.9996097683906555,
+      0.9947038292884827,
+      0.9755339622497559,
+      0.026132501661777496,
+      0.039338935166597366,
+      0.0021196252200752497,
+      0.0012804900761693716
+    ],
+    "insertion_curve": [
+      0.0012804900761693716,
+      0.022857751697301865,
+      0.535294771194458,
+      0.9963359832763672,
+      0.9987008571624756,
+      0.9995495676994324,
+      0.9996097683906555
+    ]
+  },
+  {
+    "index": 34,
+    "text": "रुको, क्या, क्या तुम मुझे graryiripy कह रहे हैं... ... टाइटैन में आविष्कार नहीं किया गया था?",
+    "true_label": "1",
+    "prediction": 1,
+    "original_confidence": 0.9998583793640137,
+    "comprehensiveness": 1.430511474609375e-06,
+    "sufficiency_difference": 8.386373519897461e-05,
+    "deletion_aopc": 0.0002821981906890869,
+    "insertion_aopc": 0.0009767015775044758,
+    "important_tokens": [
+      "iri",
+      "▁...",
+      "...",
+      "ै",
+      "▁था",
+      "▁रहे"
+    ],
+    "deletion_curve": [
+      0.9998583793640137,
+      0.9998569488525391,
+      0.9998524188995361,
+      0.9998451471328735,
+      0.9998053908348083,
+      0.9992403984069824,
+      0.998856782913208
+    ],
+    "insertion_curve": [
+      0.998856782913208,
+      0.9997745156288147,
+      0.9998185038566589,
+      0.999840497970581,
+      0.9998530149459839,
+      0.9998559951782227,
+      0.9998583793640137
+    ]
+  },
+  {
+    "index": 41,
+    "text": "भगवान 'माका, पागलों के स्वतंत्र घर के देश आशीर्वाद देते हैं.",
+    "true_label": "1",
+    "prediction": 1,
+    "original_confidence": 0.9998575448989868,
+    "comprehensiveness": 0.00018262863159179688,
+    "sufficiency_difference": 0.0001137852668762207,
+    "deletion_aopc": 0.00034259756406148273,
+    "insertion_aopc": 0.0006344914436340332,
+    "important_tokens": [
+      "▁के",
+      "का",
+      "▁के"
+    ],
+    "deletion_curve": [
+      0.9998575448989868,
+      0.999674916267395,
+      0.9994500279426575,
+      0.9993638396263123,
+      0.9997777342796326,
+      0.9997597336769104,
+      0.9990634322166443
+    ],
+    "insertion_curve": [
+      0.9990634322166443,
+      0.9997437596321106,
+      0.9997847676277161,
+      0.9996929168701172,
+      0.9993553757667542,
+      0.9997531771659851,
+      0.9998575448989868
+    ]
+  },
+  {
+    "index": 49,
+    "text": "जेनियानियाcolombia. kgm",
+    "true_label": "1",
+    "prediction": 1,
+    "original_confidence": 0.9998132586479187,
+    "comprehensiveness": -2.2649765014648438e-06,
+    "sufficiency_difference": 0.0012783408164978027,
+    "deletion_aopc": 0.0006455712848239475,
+    "insertion_aopc": -0.002242055204179552,
+    "important_tokens": [
+      "."
+    ],
+    "deletion_curve": [
+      0.9998132586479187,
+      0.9998155236244202,
+      0.9998145699501038,
+      0.999688982963562,
+      0.998534083366394,
+      0.9980829954147339,
+      0.9992274045944214,
+      0.9993743300437927,
+      0.999631404876709,
+      0.9983398914337158
+    ],
+    "insertion_curve": [
+      0.9983398914337158,
+      0.9985349178314209,
+      0.9968660473823547,
+      0.9789816737174988,
+      0.9965730905532837,
+      0.9952425956726074,
+      0.999488115310669,
+      0.999601423740387,
+      0.9997794032096863,
+      0.9998132586479187
+    ]
+  },
+  {
+    "index": 63,
+    "text": "Politics ke liye kuch log kuch bhi karne ke liye taiyar rahte hai. Lasho pe bhi siasat. But then again, AAP is wannabe congress with no base",
+    "true_label": "0",
+    "prediction": 0,
+    "original_confidence": 0.9992259740829468,
+    "comprehensiveness": 0.059213101863861084,
+    "sufficiency_difference": 0.9983710946980864,
+    "deletion_aopc": 0.7917043535465685,
+    "insertion_aopc": 0.7599748020293191,
+    "important_tokens": [
+      "▁Politic",
+      "▁with",
+      "▁hai",
+      "gress",
+      "▁ra",
+      "▁liye",
+      "▁con"
+    ],
+    "deletion_curve": [
+      0.9992259740829468,
+      0.9400128722190857,
+      0.23757998645305634,
+      0.038320619612932205,
+      0.026501815766096115,
+      0.001652542152442038,
+      0.001061887014657259
+    ],
+    "insertion_curve": [
+      0.001061887014657259,
+      0.0008548793848603964,
+      0.880582332611084,
+      0.7122979164123535,
+      0.9757753610610962,
+      0.9974836707115173,
+      0.9992259740829468
+    ]
+  },
+  {
+    "index": 64,
+    "text": "but but..she did them herself, so that's pasand, original and so edgy!",
+    "true_label": "1",
+    "prediction": 1,
+    "original_confidence": 0.9998435974121094,
+    "comprehensiveness": 8.815526962280273e-05,
+    "sufficiency_difference": 0.0006763935089111328,
+    "deletion_aopc": 0.0005241731802622477,
+    "insertion_aopc": 0.0008089145024617513,
+    "important_tokens": [
+      "she",
+      "'",
+      ",",
+      "▁that"
+    ],
+    "deletion_curve": [
+      0.9998435974121094,
+      0.9997554421424866,
+      0.9996256828308105,
+      0.9994955062866211,
+      0.9996488094329834,
+      0.9985495209693909,
+      0.9988415837287903
+    ],
+    "insertion_curve": [
+      0.9988415837287903,
+      0.9991672039031982,
+      0.9996974468231201,
+      0.9996685981750488,
+      0.9996916055679321,
+      0.9998345375061035,
+      0.9998435974121094
+    ]
+  },
+  {
+    "index": 79,
+    "text": "lol chutiye kam se kam dusri shaadi toh nahi ki na tum mulle triple talaq bolkar dusri teesri shaadi karlete ho",
+    "true_label": "0",
+    "prediction": 0,
+    "original_confidence": 0.9996137022972107,
+    "comprehensiveness": 0.004928529262542725,
+    "sufficiency_difference": 0.9881078731268644,
+    "deletion_aopc": 0.5265111536718905,
+    "insertion_aopc": 0.8324729951952273,
+    "important_tokens": [
+      "▁sha",
+      "▁nahi",
+      "adi",
+      "▁kar",
+      "iye",
+      "laq"
+    ],
+    "deletion_curve": [
+      0.9996137022972107,
+      0.994685173034668,
+      0.9043756723403931,
+      0.9327312707901001,
+      0.004524798598140478,
+      0.0011551474453881383,
+      0.0011432295432314277
+    ],
+    "insertion_curve": [
+      0.0011432295432314277,
+      0.01150582917034626,
+      0.9936608076095581,
+      0.9978050589561462,
+      0.9995152950286865,
+      0.9995966553688049,
+      0.9996137022972107
+    ]
+  },
+  {
+    "index": 85,
+    "text": "इसे इस के साथ बंद करो... क्या आप मुझे बता रहे हैं कि पिंक समाज के बाक़ी की तरह हैं?",
+    "true_label": "1",
+    "prediction": 1,
+    "original_confidence": 0.9998713731765747,
+    "comprehensiveness": 5.4836273193359375e-06,
+    "sufficiency_difference": 5.131959915161133e-05,
+    "deletion_aopc": 0.00023723840713500975,
+    "insertion_aopc": 0.0010538697242736816,
+    "important_tokens": [
+      "...",
+      "क़",
+      "▁पि",
+      "▁हैं",
+      "▁इस"
+    ],
+    "deletion_curve": [
+      0.9998713731765747,
+      0.9998658895492554,
+      0.9998561143875122,
+      0.9998341798782349,
+      0.999822199344635,
+      0.998792290687561
+    ],
+    "insertion_curve": [
+      0.998792290687561,
+      0.9998200535774231,
+      0.9998345375061035,
+      0.9998486042022705,
+      0.9998562335968018,
+      0.9998713731765747
+    ]
+  },
+  {
+    "index": 100,
+    "text": "Apni biwi ko haq Dena nahi hai par dusre ki biwi k haq k liye ladna hai. #TripleTalaq #HypocriteGaurakshaks",
+    "true_label": "0",
+    "prediction": 0,
+    "original_confidence": 0.9987820982933044,
+    "comprehensiveness": 0.00583261251449585,
+    "sufficiency_difference": 0.9967835396528244,
+    "deletion_aopc": 0.5647229086025618,
+    "insertion_aopc": 0.6744757759928083,
+    "important_tokens": [
+      "▁liye",
+      "▁dus",
+      "▁nahi",
+      "▁hai",
+      "▁hai",
+      "shak",
+      "▁haq"
+    ],
+    "deletion_curve": [
+      0.9987820982933044,
+      0.9929494857788086,
+      0.8834028840065002,
+      0.7164957523345947,
+      0.006143956445157528,
+      0.004298632964491844,
+      0.0010644266149029136
+    ],
+    "insertion_curve": [
+      0.0010644266149029136,
+      0.0019985586404800415,
+      0.11342663317918777,
+      0.9422777891159058,
+      0.9976372718811035,
+      0.9991188645362854,
+      0.9987820982933044
+    ]
+  },
+  {
+    "index": 101,
+    "text": "Hindi filmo ki piracy ka standard din-b-din girta ja raha hai :-( #Bollywood #hindimovies",
+    "true_label": "0",
+    "prediction": 0,
+    "original_confidence": 0.9952421188354492,
+    "comprehensiveness": 0.9935391978360713,
+    "sufficiency_difference": 0.9666240010410547,
+    "deletion_aopc": 0.9924395236186683,
+    "insertion_aopc": 0.44450377984903755,
+    "important_tokens": [
+      "▁Hindi",
+      "ollywood",
+      "▁gir",
+      "▁hai",
+      "B"
+    ],
+    "deletion_curve": [
+      0.9952421188354492,
+      0.001702920999377966,
+      0.006264444440603256,
+      0.0023355649318546057,
+      0.0025023343041539192,
+      0.0012077114079147577
+    ],
+    "insertion_curve": [
+      0.0012077114079147577,
+      0.028618117794394493,
+      0.00942268781363964,
+      0.9026588201522827,
+      0.29261571168899536,
+      0.9952421188354492
+    ]
+  },
+  {
+    "index": 129,
+    "text": "i, for one, support mccarthy and his methods.",
+    "true_label": "1",
+    "prediction": 1,
+    "original_confidence": 0.9998219609260559,
+    "comprehensiveness": 1.4424324035644531e-05,
+    "sufficiency_difference": 0.001262068748474121,
+    "deletion_aopc": 0.002872415951320103,
+    "insertion_aopc": 0.0011281541415623256,
+    "important_tokens": [
+      ".",
+      "thy"
+    ],
+    "deletion_curve": [
+      0.9998219609260559,
+      0.9998075366020203,
+      0.999309778213501,
+      0.996829092502594,
+      0.9874911308288574,
+      0.9979948997497559,
+      0.9988431930541992,
+      0.9983711838722229
+    ],
+    "insertion_curve": [
+      0.9983711838722229,
+      0.9985598921775818,
+      0.9991371035575867,
+      0.9995425939559937,
+      0.999789297580719,
+      0.9998258948326111,
+      0.9998186230659485,
+      0.9998219609260559
+    ]
+  },
+  {
+    "index": 133,
+    "text": "obviously because it isn't rated m it's a kids game",
+    "true_label": "1",
+    "prediction": 1,
+    "original_confidence": 0.999806821346283,
+    "comprehensiveness": 2.47955322265625e-05,
+    "sufficiency_difference": 0.00017148256301879883,
+    "deletion_aopc": 0.0003483057022094727,
+    "insertion_aopc": 0.0009563088417053223,
+    "important_tokens": [
+      "'",
+      "▁m",
+      "'"
+    ],
+    "deletion_curve": [
+      0.999806821346283,
+      0.9997820258140564,
+      0.9996438026428223,
+      0.9995094537734985,
+      0.9995869994163513,
+      0.9987702965736389
+    ],
+    "insertion_curve": [
+      0.9987702965736389,
+      0.9996353387832642,
+      0.9997170567512512,
+      0.999707043170929,
+      0.9997667670249939,
+      0.999806821346283
+    ]
+  },
+  {
+    "index": 140,
+    "text": "Online resources se bahut kuch seekh rahe",
+    "true_label": "0",
+    "prediction": 0,
+    "original_confidence": 0.9964913725852966,
+    "comprehensiveness": 0.05622130632400513,
+    "sufficiency_difference": 0.9946670513600111,
+    "deletion_aopc": 0.8431403611903079,
+    "insertion_aopc": 0.3075634033884853,
+    "important_tokens": [
+      "▁see"
+    ],
+    "deletion_curve": [
+      0.9964913725852966,
+      0.9402700662612915,
+      0.16571728885173798,
+      0.0545707531273365,
+      0.04729749634861946,
+      0.007084325887262821,
+      0.0055052838288247585,
+      0.003806488122791052,
+      0.002556388732045889
+    ],
+    "insertion_curve": [
+      0.002556388732045889,
+      0.00182432122528553,
+      0.053509898483753204,
+      0.07368139922618866,
+      0.17018045485019684,
+      0.17963778972625732,
+      0.12755469977855682,
+      0.8780784010887146,
+      0.9964913725852966
+    ]
+  },
+  {
+    "index": 142,
+    "text": "वह कितना आकर्षक लगता है!",
+    "true_label": "1",
+    "prediction": 1,
+    "original_confidence": 0.9998090863227844,
+    "comprehensiveness": -7.3909759521484375e-06,
+    "sufficiency_difference": 0.0494312047958374,
+    "deletion_aopc": 0.0013523697853088379,
+    "insertion_aopc": -0.0015794038772583008,
+    "important_tokens": [
+      "▁आकर्षक"
+    ],
+    "deletion_curve": [
+      0.9998090863227844,
+      0.9998164772987366,
+      0.9998087286949158,
+      0.9997532963752747,
+      0.999785840511322,
+      0.9995782971382141,
+      0.9919976592063904
+    ],
+    "insertion_curve": [
+      0.9919976592063904,
+      0.950377881526947,
+      0.994181215763092,
+      0.9994204044342041,
+      0.9991913437843323,
+      0.9995296001434326,
+      0.9998090863227844
+    ]
+  },
+  {
+    "index": 145,
+    "text": "it can be pretty quiet around there too",
+    "true_label": "1",
+    "prediction": 1,
+    "original_confidence": 0.9742087721824646,
+    "comprehensiveness": -0.025213181972503662,
+    "sufficiency_difference": 0.04347807168960571,
+    "deletion_aopc": -0.02320796251296997,
+    "insertion_aopc": -0.01875252276659012,
+    "important_tokens": [
+      "▁quiet"
+    ],
+    "deletion_curve": [
+      0.9742087721824646,
+      0.9994219541549683,
+      0.9994577765464783,
+      0.9983121156692505,
+      0.9984039664268494,
+      0.9974107146263123,
+      0.9941461086273193,
+      0.9947376847267151,
+      0.9974435567855835
+    ],
+    "insertion_curve": [
+      0.9974435567855835,
+      0.9307307004928589,
+      0.9736079573631287,
+      0.9917676448822021,
+      0.9820734262466431,
+      0.9925380349159241,
+      0.9888468980789185,
+      0.9957548379898071,
+      0.9742087721824646
+    ]
+  },
+  {
+    "index": 162,
+    "text": "not as relieved as i'm ke baare mein ko ho. it's a brave naya world, little lady.",
+    "true_label": "0",
+    "prediction": 1,
+    "original_confidence": 0.8065036535263062,
+    "comprehensiveness": -0.12251371145248413,
+    "sufficiency_difference": -0.1893937587738037,
+    "deletion_aopc": -0.17650321125984192,
+    "insertion_aopc": -0.037006119887034096,
+    "important_tokens": [
+      "ya",
+      "▁mein",
+      "'",
+      "▁lady",
+      "▁baar"
+    ],
+    "deletion_curve": [
+      0.8065036535263062,
+      0.9290173649787903,
+      0.9852766394615173,
+      0.9965088963508606,
+      0.9958368539810181,
+      0.9926044940948486,
+      0.9987969398498535
+    ],
+    "insertion_curve": [
+      0.9987969398498535,
+      0.9958974123001099,
+      0.9827535152435303,
+      0.9962813258171082,
+      0.9962387084960938,
+      0.9930703043937683,
+      0.8065036535263062
+    ]
+  },
+  {
+    "index": 163,
+    "text": "It's Ravi bopara and samit Patel against India! #irony yeh Kay ho Radha hai bhaiya?",
+    "true_label": "0",
+    "prediction": 0,
+    "original_confidence": 0.9940170049667358,
+    "comprehensiveness": 0.8268645256757736,
+    "sufficiency_difference": 0.9856077944859862,
+    "deletion_aopc": 0.8212852403521538,
+    "insertion_aopc": 0.3119472119025886,
+    "important_tokens": [
+      "▁hai",
+      "▁yeh",
+      "▁India",
+      "▁Patel",
+      "▁Rad"
+    ],
+    "deletion_curve": [
+      0.9940170049667358,
+      0.16715247929096222,
+      0.5458282828330994,
+      0.147516667842865,
+      0.0019536816980689764,
+      0.0012077114079147577
+    ],
+    "insertion_curve": [
+      0.0012077114079147577,
+      0.008409210480749607,
+      0.002600636100396514,
+      0.08352654427289963,
+      0.47722122073173523,
+      0.9940170049667358
+    ]
+  },
+  {
+    "index": 166,
+    "text": "लोल उस तकनीक को सन्‌ 1984 में भी उपलब्ध किया गया था!",
+    "true_label": "1",
+    "prediction": 1,
+    "original_confidence": 0.9998713731765747,
+    "comprehensiveness": 1.3113021850585938e-06,
+    "sufficiency_difference": 0.0019323229789733887,
+    "deletion_aopc": 0.0002536347934177944,
+    "insertion_aopc": 0.0011753780501229422,
+    "important_tokens": [
+      "!",
+      "▁उपलब्ध"
+    ],
+    "deletion_curve": [
+      0.9998713731765747,
+      0.9998700618743896,
+      0.9998698234558105,
+      0.9998637437820435,
+      0.999832272529602,
+      0.9998325109481812,
+      0.9996845722198486,
+      0.9983711838722229
+    ],
+    "insertion_curve": [
+      0.9983711838722229,
+      0.9979390501976013,
+      0.9997208714485168,
+      0.999752938747406,
+      0.9998233914375305,
+      0.9998528957366943,
+      0.9998654127120972,
+      0.9998713731765747
+    ]
+  },
+  {
+    "index": 173,
+    "text": "Aajkal triple talaq ke kisse nazar nahi aa rhe,arey haa ab koi chunaav thodi @INCIndia @RanaAyyub",
+    "true_label": "0",
+    "prediction": 0,
+    "original_confidence": 0.9996169805526733,
+    "comprehensiveness": 0.0002453923225402832,
+    "sufficiency_difference": 0.9863537196069956,
+    "deletion_aopc": 0.5923279601731337,
+    "insertion_aopc": 0.63216262931237,
+    "important_tokens": [
+      "▁ki",
+      "▁nahi",
+      "▁ta",
+      "y",
+      "are",
+      "▁ke",
+      "▁nazar"
+    ],
+    "deletion_curve": [
+      0.9996169805526733,
+      0.9993715882301331,
+      0.997539758682251,
+      0.035528939217329025,
+      0.0031410318333655596,
+      0.0008637839346192777
+    ],
+    "insertion_curve": [
+      0.0008637839346192777,
+      0.013263260945677757,
+      0.15344737470149994,
+      0.9992910623550415,
+      0.9995133876800537,
+      0.9996169805526733
+    ]
+  },
+  {
+    "index": 176,
+    "text": "@chatmasala9 hahaha but bieber sy bachna mushkil hi nahi naa mumkin hae ;) #sarcasm",
+    "true_label": "0",
+    "prediction": 1,
+    "original_confidence": 0.6531765460968018,
+    "comprehensiveness": -0.3460928797721863,
+    "sufficiency_difference": -0.0003827810287475586,
+    "deletion_aopc": -0.34607402483622235,
+    "insertion_aopc": -0.34263190627098083,
+    "important_tokens": [
+      "cas",
+      "m",
+      "sar",
+      "▁ha",
+      "▁nahi"
+    ],
+    "deletion_curve": [
+      0.6531765460968018,
+      0.999269425868988,
+      0.999350368976593,
+      0.9996670484542847,
+      0.9994553923606873,
+      0.9989733695983887,
+      0.9987878203392029
+    ],
+    "insertion_curve": [
+      0.9987878203392029,
+      0.6535593271255493,
+      0.6524603962898254,
+      0.6526397466659546,
+      0.6530076265335083,
+      0.6720918416976929,
+      0.6531765460968018
+    ]
+  },
+  {
+    "index": 196,
+    "text": "well, main like woh. here tum go.",
+    "true_label": "0",
+    "prediction": 0,
+    "original_confidence": 0.882998526096344,
+    "comprehensiveness": 0.04505586624145508,
+    "sufficiency_difference": 0.868462304584682,
+    "deletion_aopc": 0.5272718662279658,
+    "insertion_aopc": 0.5422551295021549,
+    "important_tokens": [
+      "▁tum",
+      "▁here"
+    ],
+    "deletion_curve": [
+      0.882998526096344,
+      0.8379426598548889,
+      0.7759702801704407,
+      0.16236186027526855,
+      0.0008891920442692935,
+      0.0014693069970235229
+    ],
+    "insertion_curve": [
+      0.0014693069970235229,
+      0.014536221511662006,
+      0.09141488373279572,
+      0.8772314190864563,
+      0.852441132068634,
+      0.882998526096344
+    ]
+  },
+  {
+    "index": 210,
+    "text": "लेकिन कैसा?",
+    "true_label": "1",
+    "prediction": 1,
+    "original_confidence": 0.9990643858909607,
+    "comprehensiveness": 0.010562598705291748,
+    "sufficiency_difference": 0.03436189889907837,
+    "deletion_aopc": 0.027502119541168213,
+    "insertion_aopc": 0.04563353459040324,
+    "important_tokens": [
+      "▁कैसा"
+    ],
+    "deletion_curve": [
+      0.9990643858909607,
+      0.988501787185669,
+      0.9978783130645752,
+      0.9283066987991333
+    ],
+    "insertion_curve": [
+      0.9283066987991333,
+      0.9647024869918823,
+      0.9580538272857666,
+      0.9990643858909607
+    ]
+  },
+  {
+    "index": 212,
+    "text": "Sir India me sabse gandi,ghatiya kuch hai to politics aur sari party ek hi thali ke chatte hai.",
+    "true_label": "0",
+    "prediction": 0,
+    "original_confidence": 0.9996121525764465,
+    "comprehensiveness": 0.0004628300666809082,
+    "sufficiency_difference": 0.893252544105053,
+    "deletion_aopc": 0.5485655782201017,
+    "insertion_aopc": 0.8480236657584707,
+    "important_tokens": [
+      "▁tha",
+      "▁politic",
+      "▁hai",
+      "▁",
+      "▁party"
+    ],
+    "deletion_curve": [
+      0.9996121525764465,
+      0.9991493225097656,
+      0.9755439758300781,
+      0.7151925563812256,
+      0.014173579402267933,
+      0.0010078537743538618,
+      0.001212158240377903
+    ],
+    "insertion_curve": [
+      0.001212158240377903,
+      0.10635960847139359,
+      0.9910773038864136,
+      0.9992788434028625,
+      0.9995112419128418,
+      0.9995757937431335,
+      0.9996121525764465
+    ]
+  },
+  {
+    "index": 221,
+    "text": "you are sach mein helpful aren't ya?",
+    "true_label": "1",
+    "prediction": 1,
+    "original_confidence": 0.9997785687446594,
+    "comprehensiveness": -4.756450653076172e-05,
+    "sufficiency_difference": 0.009672880172729492,
+    "deletion_aopc": 0.0002677440643310547,
+    "insertion_aopc": -0.0010150671005249023,
+    "important_tokens": [
+      "▁ya",
+      "▁helpful"
+    ],
+    "deletion_curve": [
+      0.9997785687446594,
+      0.9998261332511902,
+      0.9997979998588562,
+      0.9998190999031067,
+      0.9997362494468689,
+      0.999037504196167,
+      0.9988479614257812
+    ],
+    "insertion_curve": [
+      0.9988479614257812,
+      0.9901056885719299,
+      0.9990901947021484,
+      0.9987422823905945,
+      0.9995030164718628,
+      0.999777615070343,
+      0.9997785687446594
+    ]
+  },
+  {
+    "index": 240,
+    "text": "#TripleTalaq Kya congress ka Kapil sibbal supreme court mein Ram mandir ke liye bhe astha wali daleel ke saath Ram mandir ka paksh rakhega?",
+    "true_label": "0",
+    "prediction": 0,
+    "original_confidence": 0.9994049072265625,
+    "comprehensiveness": 0.0010135769844055176,
+    "sufficiency_difference": 0.9985473935957998,
+    "deletion_aopc": 0.4638564120007989,
+    "insertion_aopc": 0.6605413133705346,
+    "important_tokens": [
+      "▁bhe",
+      "tha",
+      "e",
+      "eel",
+      "dir",
+      "▁ke",
+      "▁rakh",
+      "?"
+    ],
+    "deletion_curve": [
+      0.9994049072265625,
+      0.998391330242157,
+      0.9974606037139893,
+      0.9968461394309998,
+      0.21781541407108307,
+      0.0015410748310387135,
+      0.0012364090653136373
+    ],
+    "insertion_curve": [
+      0.0012364090653136373,
+      0.0008575136307626963,
+      0.0018101971363648772,
+      0.9783951044082642,
+      0.9914408922195435,
+      0.9987577199935913,
+      0.9994049072265625
+    ]
+  },
+  {
+    "index": 261,
+    "text": "Its all about politics Agar kisi ko triple talaaq ke bare me nahi pata hai to uske bare me puche Aur media ko dalali band kar dena chahiye",
+    "true_label": "0",
+    "prediction": 0,
+    "original_confidence": 0.9993804693222046,
+    "comprehensiveness": 0.4128008484840393,
+    "sufficiency_difference": 0.9943411005660892,
+    "deletion_aopc": 0.8740075106383302,
+    "insertion_aopc": 0.5872235589311459,
+    "important_tokens": [
+      "▁politic",
+      "che",
+      "▁Agar",
+      "▁about",
+      "ali",
+      "▁Aur",
+      "▁bare"
+    ],
+    "deletion_curve": [
+      0.9993804693222046,
+      0.5865796208381653,
+      0.028609469532966614,
+      0.0035760316532105207,
+      0.007235887460410595,
+      0.0008637839346192777
+    ],
+    "insertion_curve": [
+      0.0008637839346192777,
+      0.0050393687561154366,
+      0.047483403235673904,
+      0.9634358286857605,
+      0.925097644329071,
+      0.9993804693222046
+    ]
+  },
+  {
+    "index": 281,
+    "text": "isiliye tumhari aukaat 2 kodi ki hai , laash jaise words use karke apni politics nhi chamka paoge BABU",
+    "true_label": "0",
+    "prediction": 0,
+    "original_confidence": 0.9996127486228943,
+    "comprehensiveness": 0.10561996698379517,
+    "sufficiency_difference": 0.13487374782562256,
+    "deletion_aopc": 0.6857653449502928,
+    "insertion_aopc": 0.9751583815086633,
+    "important_tokens": [
+      "▁politic",
+      "ABU",
+      "▁cha",
+      "▁kodi",
+      "▁tum",
+      "s"
+    ],
+    "deletion_curve": [
+      0.9996127486228943,
+      0.8939927816390991,
+      0.9807865023612976,
+      0.003020721487700939,
+      0.000697621435392648,
+      0.0034649642184376717,
+      0.0011218308936804533
+    ],
+    "insertion_curve": [
+      0.0011218308936804533,
+      0.8647390007972717,
+      0.9951915740966797,
+      0.9990039467811584,
+      0.999542236328125,
+      0.9995917677879333,
+      0.9996127486228943
+    ]
+  }
+]

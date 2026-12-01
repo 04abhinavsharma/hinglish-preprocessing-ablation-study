@@ -1,0 +1,50 @@
+{
+    "experiments": [
+        "E0",
+        "E1",
+        "E2",
+        "E3a"
+    ],
+    "test_rows": 897,
+    "seed": 42,
+    "model": "FacebookAI/xlm-roberta-base",
+    "selection_metric": "validation_macro_f1",
+    "metrics": {
+        "E0": {
+            "accuracy": 0.9386845039018952,
+            "macro_precision": 0.9415784383589535,
+            "macro_recall": 0.9353733815115929,
+            "macro_f1": 0.9377134452349238,
+            "weighted_f1": 0.9384677497351605,
+            "roc_auc": 0.9903066345478269,
+            "average_precision": 0.992120040394412
+        },
+        "E1": {
+            "accuracy": 0.9375696767001115,
+            "macro_precision": 0.9385607998139966,
+            "macro_recall": 0.9354486600421559,
+            "macro_f1": 0.9367680083785662,
+            "weighted_f1": 0.9374585543585112,
+            "roc_auc": 0.9908762420957543,
+            "average_precision": 0.9926407204805596
+        },
+        "E2": {
+            "accuracy": 0.9420289855072463,
+            "macro_precision": 0.9433991862842337,
+            "macro_recall": 0.9397320084311954,
+            "macro_f1": 0.9412544080604534,
+            "weighted_f1": 0.9419086627970649,
+            "roc_auc": 0.9897545919903644,
+            "average_precision": 0.991522079873359
+        },
+        "E3a": {
+            "accuracy": 0.9431438127090301,
+            "macro_precision": 0.94469396228708,
+            "macro_recall": 0.9407482685937971,
+            "macro_f1": 0.9423691063035324,
+            "weighted_f1": 0.9430171780081315,
+            "roc_auc": 0.9905952022483188,
+            "average_precision": 0.9923002194700962
+        }
+    }
+}

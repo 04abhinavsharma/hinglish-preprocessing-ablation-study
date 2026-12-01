@@ -1,0 +1,2 @@
+experiment,test_set_size,sample_size,ig_steps,occlusion_sample_size,faithfulness_sample_size,correct_predictions_in_sample,incorrect_predictions_in_sample,sample_accuracy,mean_comprehensiveness,mean_sufficiency_difference,mean_deletion_aopc,mean_insertion_aopc,mean_ig_occlusion_spearman,mean_ig_occlusion_top_k_overlap,correct_case_studies,incorrect_case_studies
+E5,897,100,16,30,30,91,9,0.91,0.09359964326334497,0.4535048490467792,0.3322059447967901,0.30723462496561404,0.0011059448425495906,0.3133333333333333,10,9

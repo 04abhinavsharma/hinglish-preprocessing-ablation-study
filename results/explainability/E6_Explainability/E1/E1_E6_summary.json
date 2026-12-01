@@ -1,0 +1,19 @@
+{
+  "experiment": "E1",
+  "test_set_size": 897,
+  "sample_size": 100,
+  "ig_steps": 16,
+  "occlusion_sample_size": 30,
+  "faithfulness_sample_size": 30,
+  "correct_predictions_in_sample": 91,
+  "incorrect_predictions_in_sample": 9,
+  "sample_accuracy": 0.91,
+  "mean_comprehensiveness": 0.13537271129898726,
+  "mean_sufficiency_difference": 0.08331926822041472,
+  "mean_deletion_aopc": 0.3449366771321677,
+  "mean_insertion_aopc": 0.41846213973407254,
+  "mean_ig_occlusion_spearman": 0.053297025526333835,
+  "mean_ig_occlusion_top_k_overlap": 0.36666666666666664,
+  "correct_case_studies": 10,
+  "incorrect_case_studies": 9
+}
