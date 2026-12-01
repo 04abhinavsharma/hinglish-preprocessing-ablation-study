@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+*.log
+.DS_Store
+
+# Dataset and generated artifacts (do not commit private/large data by default)
+data/*.csv
+data/**/*.csv
+data/*.pkl
+data/**/*.pkl
+outputs/
+checkpoints/
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Keep selected result summaries/plots only if intentionally copied into results/
+results/*
+!results/README.md
+!results/.gitkeep

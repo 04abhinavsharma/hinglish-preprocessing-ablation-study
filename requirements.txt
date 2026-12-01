@@ -1,0 +1,17 @@
+# Versions are intentionally not pinned: the notebooks contain API compatibility
+# branches for different Transformers releases. Pin versions after reproducing
+# the original Colab runtime if strict bit-for-bit reproducibility is required.
+pandas
+numpy
+scikit-learn
+scipy
+matplotlib
+seaborn
+torch
+transformers
+datasets
+accelerate
+sentencepiece
+rapidfuzz
+tqdm
+captum

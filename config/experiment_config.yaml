@@ -1,0 +1,30 @@
+project:
+  name: Hinglish Code-Mixed Text Preprocessing Ablation Study
+  seed: 42
+
+dataset:
+  text_column: text
+  label_column: label
+  splits: [train, validation, test]
+
+model:
+  name: FacebookAI/xlm-roberta-base
+  max_length: 160
+  num_labels: 2
+
+training:
+  epochs: 3
+  per_device_train_batch_size: 8
+  per_device_eval_batch_size: 8
+  learning_rate: 0.00002
+  weight_decay: 0.01
+  seed: 42
+
+lid:
+  model: speedy383079/XLM-V-Tuktuk-HIEN-LID
+  labels: [HI, EN, NE, OT]
+
+explainability:
+  status: methodology-described-code-not-present-in-supplied-notebooks
+  integrated_gradients_steps: 16
+  occlusion_sample_size: 30

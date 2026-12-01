@@ -1,0 +1,65 @@
+{
+  "source_files": [
+    "Hinglish_Ablation_Study_E3b_Onwards.ipynb",
+    "Copy_of_XLM_V_Tuktuk_HIEN_LID (1).ipynb"
+  ],
+  "notebooks": [
+    {
+      "file": "00_dataset_audit_and_lid.ipynb",
+      "source": "Copy_of_XLM_V_Tuktuk_HIEN_LID (1).ipynb",
+      "cells": "0-24"
+    },
+    {
+      "file": "01_E0_E1_baseline_basic_normalization.ipynb",
+      "source": "Copy_of_XLM_V_Tuktuk_HIEN_LID (1).ipynb",
+      "cells": "25-36"
+    },
+    {
+      "file": "02_E2_language_aware.ipynb",
+      "source": "Copy_of_XLM_V_Tuktuk_HIEN_LID (1).ipynb",
+      "cells": "37-70"
+    },
+    {
+      "file": "03_E3a_repeated_character_normalization.ipynb",
+      "source": "Copy_of_XLM_V_Tuktuk_HIEN_LID (1).ipynb",
+      "cells": "94-105"
+    },
+    {
+      "file": "04_E3b_spelling_variant_normalization.ipynb",
+      "source": "Hinglish_Ablation_Study_E3b_Onwards.ipynb",
+      "cells": "0-24"
+    },
+    {
+      "file": "05_E4a_contractions_informal_expressions.ipynb",
+      "source": "Hinglish_Ablation_Study_E3b_Onwards.ipynb",
+      "cells": "25-37"
+    },
+    {
+      "file": "06_E4b_hashtag_punctuation.ipynb",
+      "source": "Hinglish_Ablation_Study_E3b_Onwards.ipynb",
+      "cells": "38-50"
+    },
+    {
+      "file": "07_E5_integrated_pipeline.ipynb",
+      "source": "Hinglish_Ablation_Study_E3b_Onwards.ipynb",
+      "cells": "53-85"
+    },
+    {
+      "file": "08_early_experiment_recovery_and_reporting.ipynb",
+      "source": "Copy_of_XLM_V_Tuktuk_HIEN_LID (1).ipynb",
+      "cells": "71-93"
+    },
+    {
+      "file": "09_consolidated_evaluation_and_eda.ipynb",
+      "source": "Copy_of_XLM_V_Tuktuk_HIEN_LID (1).ipynb",
+      "cells": "106-111"
+    },
+    {
+      "file": "10_E3b_onwards_artifact_recovery.ipynb",
+      "source": "Hinglish_Ablation_Study_E3b_Onwards.ipynb",
+      "cells": "86-120"
+    }
+  ],
+  "e4c": "Skipped; not a trained experiment",
+  "e6": "No executable implementation in supplied notebooks"
+}
